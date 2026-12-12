@@ -1,27 +1,29 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./logos/logo_white.png">
-    <img src="./logos/logo_black.png" alt="IRONBOUND Logo" width="500">
+    <img src="./logos/logo_black.png" alt="ironbound logo" width="500">
   </picture>
 </div>
 
 # Team Roles & Responsibilities
-* **Justin:** Documentation, Quality Assurance, Front End
-* **Chas:** Team Lead, Back End, Front End
-* **Dylan:** Documentation, Back End, Quality Assurance
+* **Justin:** Documentation, Sound Design, Quality Assurance
+* **Chas:** Team Lead, Asset Manager, Developer
+* **Dylan:** Development, Documentation, Quality Assurance
 
 # Project Brand Kit & Identity Guidelines
 
 ## Brand Overview
-* **Project Name:** IRONBOUND
+* **Project Name:** Ironbound
+* **Engine:** Godot
+* **Language:** C#
 
-IRONBOUND is a gritty post-apocalyptic cooperative survival game set in a world where nature has begun reclaiming the remains of human industry. Its visual identity balances decaying rail infrastructure, rusted machinery, and environmental danger with the beauty of forests, open skies, snow, and overgrown landscapes.
+Ironbound is a gritty post-apocalyptic survival game set in a world where nature has begun reclaiming the remains of human industry. Its visual identity balances decaying rail infrastructure, rusted machinery, and environmental danger with the beauty of forests, open skies, snow, and overgrown landscapes.
 
 The brand should feel industrial, weathered, atmospheric, and resilient. Human-made structures should appear worn and fading, while vegetation and natural lighting should communicate that the world continues beyond the collapse.
 
 ## Logo
 
-Use the IRONBOUND logo consistently across the game, repository documentation, marketing materials, presentations, and project-related media.
+Use the Ironbound logo consistently across the game, repository documentation, marketing materials, presentations, and project-related media.
 
 ### SVG Files
 
@@ -42,7 +44,7 @@ Use the IRONBOUND logo consistently across the game, repository documentation, m
 
 ## Color Palette
 
-The IRONBOUND color palette combines industrial materials, weathered infrastructure, environmental storytelling, and natural landscapes. Use these colors consistently in UI elements, environmental art, documentation, presentations, and promotional materials.
+The Ironbound color palette combines industrial materials, weathered infrastructure, environmental storytelling, and natural landscapes. Use these colors consistently in UI elements, environmental art, documentation, presentations, and promotional materials.
 
 <div style="overflow-x:auto">
   <table>
@@ -131,11 +133,11 @@ The IRONBOUND color palette combines industrial materials, weathered infrastruct
 
 ## Typography
 
-IRONBOUND uses two primary typefaces to create a contrast between harsh industrial branding and readable in-game information.
+Ironbound uses two primary typefaces to create a contrast between harsh industrial branding and readable in-game information.
 
 | Font | Use | Guidelines |
 |---|---|---|
-| **Impact** | Game title and major display text | Use for the IRONBOUND title, logo-adjacent headings, title screens, and major promotional material. Use sparingly so it retains impact. |
+| **Impact** | Game title and major display text | Use for the Ironbound title, logo-adjacent headings, title screens, and major promotional material. Use sparingly so it retains impact. |
 | **Syne Mono** | In-game text and interface typography | Use for HUD text, menus, dialogue interfaces, item descriptions, system messages, documentation callouts, and technical or industrial-themed UI elements. |
 
 ### Typography Rules
@@ -151,7 +153,7 @@ IRONBOUND uses two primary typefaces to create a contrast between harsh industri
 
 ### Tone and Atmosphere
 
-IRONBOUND should communicate a harsh but visually striking post-apocalyptic world. The game should emphasize the contrast between abandoned human infrastructure and the resilience of nature.
+Ironbound should communicate a harsh but visually striking post-apocalyptic world. The game should emphasize the contrast between abandoned human infrastructure and the resilience of nature.
 
 Core identity traits include:
 - **Industrial:** Rusted trains, machinery, rail lines, warning lights, metal structures, and damaged equipment.
@@ -173,13 +175,13 @@ Core identity traits include:
 
 ## Brand Summary
 
-IRONBOUND combines post-apocalyptic industrial decay with the quiet beauty of a world reclaimed by nature. The project’s visual identity should consistently communicate danger, survival, machinery, weathering, and environmental resilience while keeping the game readable and approachable for players.
+Ironbound combines post-apocalyptic industrial decay with the quiet beauty of a world reclaimed by nature. The project’s visual identity should consistently communicate danger, survival, machinery, weathering, and environmental resilience while keeping the game readable and approachable for players.
 
 ---
 
 # Contribution Guide
 
-This guide defines the workflow standards for contributing to **IRONBOUND**. All significant work should be tracked through a GitHub issue, completed on a dedicated branch, reviewed through a pull request, and merged into `main` only after approval.
+This guide defines the workflow standards for contributing to **Ironbound**. All significant work should be tracked through a GitHub issue, completed on a dedicated branch, reviewed through a pull request, and merged into `main` only after approval.
 
 ## Repository Workflow Standards
 
@@ -318,36 +320,3 @@ All significant changes must be submitted through a pull request before merging 
 
 - Closes #<issue-number>
 ```
-
----
-
-# README TODO
-- [ ] **Team Roles & Responsibilities:**
-  - [ ] Formal organization of team members
-  - [ ] Assigned leadership/technical roles
-  - [ ] Defined individual domain ownership
-- [x] **Project Brand Kit & Identity Guidelines:**
-  - [x] Name
-  - [x] Project Logo
-  - [x] Color Palette
-  - [x] Typography Standards
-  - [x] Brand Identity Standards
-- [ ] **Contribution Guide:**
-  - [x] Repository Workflow Standards
-  - [x] Branch Naming Conventions
-  - [ ] Pull Request Procedures
-  - [ ] Code Review Requirements
-  - [x] Commit Message Formats
-- [ ] **AI Log & Usage Policy:**
-  - [ ] Guidelines documenting approved generative AI tools
-  - [ ] Transparency protocols
-- [ ] **Market Feasibility Analysis:**
-  - [ ] Existing Solutions
-  - [ ] Target Audience Identification
-  - [ ] Competitor Analysis
-  - [ ] Value Proposition mapping
-- [ ] **Project Business Case:**
-  - [ ] Introduction
-  - [ ] Customers & Competitors
-  - [ ] Innovation & Impact
-  - [ ] Role Statements
